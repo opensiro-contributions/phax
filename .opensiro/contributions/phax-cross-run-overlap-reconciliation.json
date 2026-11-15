@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "phax-cross-run-overlap-reconciliation",
+  "original_repository": "lbdremy/phax",
+  "legacy_sources": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/data/assessment-candidate-batches/2026-11-06-13.json",
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/phax-s2/CONTRIBUTION_HANDOFF.md"
+  ],
+  "title": "Normalize repository-relative paths in cross-run plan overlap",
+  "work_state": "DELIVERED",
+  "next_action": "No engineering or outreach while owner_control is PAUSE; no maintenance commitment",
+  "source_revision": "1eeff6b0792ce90edf0e11b18557613f3aa7dae9",
+  "native_evidence": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/phax-s2/normalize-overlap-paths.patch",
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/phax-s2/CONTRIBUTION_HANDOFF.md"
+  ],
+  "work_branches": [],
+  "external_prs": [
+    "https://github.com/lbdremy/phax/pull/205"
+  ],
+  "last_event_id": null
+}
